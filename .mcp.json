@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "project-manager": {
+      "command": "uv",
+      "args": [
+        "run",
+        "server.py"
+      ],
+      "cwd": "{workspace}"
+    }
+  }
+}
