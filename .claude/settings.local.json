@@ -1,0 +1,10 @@
+{
+  "enabledMcpjsonServers": [
+    "project-manager"
+  ],
+  "permissions": {
+    "allow": [
+      "mcp__project-manager__list_tasks"
+    ]
+  }
+}
