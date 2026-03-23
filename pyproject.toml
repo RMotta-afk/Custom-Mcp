@@ -5,6 +5,9 @@ description = "Custom MCP server"
 requires-python = ">=3.10"
 dependencies = [
     "mcp[cli]",
+    "fastapi",
+    "uvicorn[standard]",
+    "sse-starlette",
 ]
 
 [build-system]
